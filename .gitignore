@@ -1,0 +1,31 @@
+# Python bytecode and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Downloaded or derived data (keep only folder placeholders)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Saved model artifacts
+models/
+*.joblib
+*.pkl
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,62 @@
+# Customer Churn Prediction with Explainable Machine Learning
+
+**Status:** Project setup is in progress. Model results will be added after the analysis is complete.
+
+## Project question
+
+Can customer records from the first nine months help identify customers whose recorded churn status is positive at month 12? The UCI dataset description specifies a three-month planning gap between the feature period and the churn label.
+
+This is a learning and portfolio project. Predictions may help an analytics team prioritize customers for review. They do not establish why a customer churned or whether an offer would change that outcome.
+
+## Dataset
+
+We selected the [Iranian Churn dataset from the UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/563/iranian%2Bchurn%2Bdatase). UCI describes each row as one customer, with customer attributes aggregated from the first nine months and the churn label recorded at month 12.
+
+The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the source when reusing it:
+
+> Iranian Churn [Dataset]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5JW3Z.
+
+Raw and processed data files are kept out of Git by default. The source and data handling decisions will be documented as the project develops.
+
+## Planned workflow
+
+- Audit the data, target, class balance, and possible leakage.
+- Explore customer patterns with clear charts.
+- Compare a simple baseline with a small set of classical machine-learning models using scikit-learn pipelines.
+- Evaluate results with measures suited to churn classification and explain influential features.
+- Report limitations and avoid treating associations as proof of causes.
+
+No model results or business impact claims have been measured yet.
+
+## Project structure
+
+~~~text
+data/
+  raw/                 Downloaded source data (not tracked by Git)
+  processed/           Derived data (not tracked by Git)
+notebooks/             Step-by-step analysis notebooks
+reports/figures/       Charts prepared for the report
+src/                   Reusable project code, if needed
+~~~
+
+## Setup
+
+The project currently uses Python 3.13.5. From the project folder, create and install the environment on Windows PowerShell:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m jupyterlab
+~~~
+
+## Limitations
+
+- This dataset is from an Iranian telecom company; results do not establish how customers in India behave.
+- Churn labels and feature definitions come from the dataset documentation and will be checked against the downloaded file.
+- This observational dataset can show associations, not prove that a feature causes churn or that changing it will prevent churn.
+- It does not show whether a retention action would work, what it costs, or what business outcome it would produce.
+- The model is for learning and portfolio review, not ready-made production decisions.
+
+## License and attribution
+
+The dataset has its own CC BY 4.0 terms and source citation above. A separate license for this project's code will be selected before publication.
