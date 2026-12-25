@@ -29,3 +29,7 @@ models/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Local Anaconda and notebook helper files
+.virtual_documents/
+anaconda_projects/
