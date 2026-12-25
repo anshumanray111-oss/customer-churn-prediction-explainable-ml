@@ -16,15 +16,15 @@ The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/b
 
 > Iranian Churn [Dataset]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5JW3Z.
 
-Raw and processed data files are kept out of Git by default. The source and data handling decisions will be documented as the project develops.
+Raw and processed data files are kept out of Git by default. The audit notebook documents the source data checks and handling decisions.
 
-## Planned workflow
+## Completed workflow
 
-- Audit the data, target, class balance, and possible leakage.
-- Explore customer patterns with clear charts.
-- Compare a simple baseline with a small set of classical machine-learning models using scikit-learn pipelines.
-- Evaluate results with measures suited to churn classification and explain influential features.
-- Report limitations and avoid treating associations as proof of causes.
+- Audited the data, target, class balance, duplicate profiles, and possible leakage.
+- Explored feature distributions with charts.
+- Compared a majority-class baseline, logistic regression pipelines, and random forests.
+- Evaluated churn classification and measured permutation feature importance.
+- Documented limitations and the exploratory nature of the test results.
 
 ## Exploratory results
 
@@ -48,9 +48,11 @@ data/
   raw/                 Downloaded source data (not tracked by Git)
   processed/           Derived data (not tracked by Git)
 notebooks/             Step-by-step analysis notebooks
-reports/figures/       Charts prepared for the report
-src/                   Reusable project code, if needed
+reports/               Summary report
+src/                   Reserved for reusable project code
 ~~~
+
+Read the [project report](reports/PROJECT_REPORT.md) for the audit findings, model comparison, and interpretation.
 
 ## Reproduce the notebooks
 
@@ -71,11 +73,11 @@ python -m venv .venv
 ## Limitations
 
 - This dataset is from an Iranian telecom company; results do not establish how customers in India behave.
-- Churn labels and feature definitions come from the dataset documentation and will be checked against the downloaded file.
+- Churn labels and feature timing come from the dataset documentation. The CSV has no timestamps to verify the timing independently.
 - This observational dataset can show associations, not prove that a feature causes churn or that changing it will prevent churn.
 - It does not show whether a retention action would work, what it costs, or what business outcome it would produce.
 - The model is for learning and portfolio review, not ready-made production decisions.
 
 ## License and attribution
 
-The dataset has its own CC BY 4.0 terms and source citation above. A separate license for this project's code will be selected before publication.
+The dataset has its own CC BY 4.0 terms and source citation above. No separate software license has been selected for this project's code.
