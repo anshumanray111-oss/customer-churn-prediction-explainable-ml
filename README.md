@@ -10,7 +10,7 @@ This is a learning and portfolio project. Predictions may help an analytics team
 
 ## Dataset
 
-We selected the [Iranian Churn dataset from the UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/563/iranian%2Bchurn%2Bdatase). UCI describes each row as one customer, with customer attributes aggregated from the first nine months and the churn label recorded at month 12.
+We selected the [Iranian Churn dataset from the UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/563/iranian%2Bchurn%2Bdataset). UCI describes each row as one customer, with customer attributes aggregated from the first nine months and the churn label recorded at month 12.
 
 The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the source when reusing it:
 
@@ -28,7 +28,18 @@ Raw and processed data files are kept out of Git by default. The source and data
 
 ## Exploratory results
 
-On 635 test rows, the random forest achieved an F1 score of 0.856 and average precision of 0.952. It identified 95 of 101 churn cases. Complains, Status, and Subscription Length had the largest permutation importance scores. The test set was also used during model comparison, so these results are exploratory. Business impact has not been measured.
+The majority-class baseline had 0 recall for churn on the test set. Five-fold group-aware cross-validation on the training data gave these mean scores:
+
+| Model | F1 | Balanced accuracy | ROC AUC | Average precision |
+| --- | ---: | ---: | ---: | ---: |
+| Logistic regression with Status | 0.643 | 0.861 | 0.936 | 0.756 |
+| Logistic regression without Status | 0.605 | 0.844 | 0.929 | 0.753 |
+| Random forest with Status | 0.859 | 0.942 | 0.983 | 0.920 |
+| Random forest without Status | 0.840 | 0.927 | 0.978 | 0.892 |
+
+The random forest with Status performed best on these cross-validation measures. On 635 test rows, it achieved an F1 score of 0.856 and average precision of 0.952. It identified 95 of 101 churn cases and incorrectly flagged 26 customers who did not churn. Permutation importance ranked Complains, Status, and Subscription Length highest for this model.
+
+These test results and feature rankings are exploratory because the test set was also used during model comparison. The dataset has no customer identifier or timestamps to independently verify customer identity or feature timing. Business impact has not been measured.
 
 ## Project structure
 
