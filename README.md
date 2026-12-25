@@ -1,6 +1,6 @@
 # Customer Churn Prediction with Explainable Machine Learning
 
-**Status:** Project setup is in progress. Model results will be added after the analysis is complete.
+**Status:** Data audit and exploratory model comparison are complete. Results and limitations are documented below.
 
 ## Project question
 
@@ -26,7 +26,9 @@ Raw and processed data files are kept out of Git by default. The source and data
 - Evaluate results with measures suited to churn classification and explain influential features.
 - Report limitations and avoid treating associations as proof of causes.
 
-No model results or business impact claims have been measured yet.
+## Exploratory results
+
+On 635 test rows, the random forest achieved an F1 score of 0.856 and average precision of 0.952. It identified 95 of 101 churn cases. Complains, Status, and Subscription Length had the largest permutation importance scores. The test set was also used during model comparison, so these results are exploratory. Business impact has not been measured.
 
 ## Project structure
 
