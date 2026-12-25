@@ -6,7 +6,7 @@
 
 Can customer records from the first nine months help identify customers whose recorded churn status is positive at month 12? The UCI dataset description specifies a three-month planning gap between the feature period and the churn label.
 
-This is a learning and portfolio project. Predictions may help an analytics team prioritize customers for review. They do not establish why a customer churned or whether an offer would change that outcome.
+The analysis evaluates whether historical customer records can help prioritize customers for churn review. It compares predictive models and examines which recorded features they use most.
 
 ## Dataset
 
@@ -72,11 +72,10 @@ python -m venv .venv
 
 ## Limitations
 
-- This dataset is from an Iranian telecom company; results do not establish how customers in India behave.
+- Model performance has been measured on this dataset only.
 - Churn labels and feature timing come from the dataset documentation. The CSV has no timestamps to verify the timing independently.
 - This observational dataset can show associations, not prove that a feature causes churn or that changing it will prevent churn.
 - It does not show whether a retention action would work, what it costs, or what business outcome it would produce.
-- The model is for learning and portfolio review, not ready-made production decisions.
 
 ## License and attribution
 

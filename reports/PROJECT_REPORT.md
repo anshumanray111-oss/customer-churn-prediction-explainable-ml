@@ -27,6 +27,6 @@ Permutation importance measured by average precision ranked `Complains`, `Status
 
 ## Interpretation and limits
 
-The test set was also inspected during logistic model comparison. Its scores and permutation rankings are exploratory. No untouched final holdout remains for an independent performance claim. The source documentation describes a three-month gap between feature collection and the churn label, but the CSV has no timestamps to verify it. The dataset represents an Iranian telecom company, and the results do not establish performance for other populations. No retention intervention, cost, or business impact was measured.
+The test set was also inspected during logistic model comparison. Its scores and permutation rankings are exploratory. No untouched final holdout remains for an independent performance claim. The source documentation describes a three-month gap between feature collection and the churn label, but the CSV has no timestamps to verify it. Model performance has been measured on this dataset only. No retention intervention, cost, or business impact was measured.
 
 The notebooks contain the analysis and code. See the repository README for the dataset source and reproduction steps.
