@@ -52,6 +52,12 @@ reports/figures/       Charts prepared for the report
 src/                   Reusable project code, if needed
 ~~~
 
+## Reproduce the notebooks
+
+1. Download the Iranian Churn dataset from the UCI link above. Extract `Customer Churn.csv` to `data/raw/extracted/Customer Churn.csv` inside this project. The CSV is excluded from Git, so it must be supplied locally.
+2. Set up the Python environment using the commands below, then open JupyterLab from the project folder.
+3. In JupyterLab, select the Python kernel from `.venv`. Run `notebooks/01_data_audit.ipynb` and then `notebooks/02_data_preparation.ipynb` from the top. Each notebook reads the CSV directly and can run independently.
+
 ## Setup
 
 The project currently uses Python 3.13.5. From the project folder, create and install the environment on Windows PowerShell:
