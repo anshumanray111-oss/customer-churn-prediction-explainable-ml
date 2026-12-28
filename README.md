@@ -41,6 +41,20 @@ The random forest with Status performed best on these cross-validation measures.
 
 These test results and feature rankings are exploratory because the test set was also used during model comparison. The dataset has no customer identifier or timestamps to independently verify customer identity or feature timing. Business impact has not been measured.
 
+## Notebook screenshots
+
+### Data audit: range and scale checks
+
+The audit notebook checks recorded ranges and visualizes feature distributions. This screenshot shows the Call Failure and Seconds of Use histograms.
+
+![Data audit notebook showing range checks and feature histograms](reports/images/data-audit-distributions.png)
+
+### Exploratory permutation feature importance
+
+The chart ranks eight features by the mean drop in average precision when their values are permuted. Complains, Status, and Subscription Length rank highest. These rankings describe model reliance on this dataset and do not establish causes of churn.
+
+![Top eight features ranked by permutation importance](reports/images/permutation-feature-importance.png)
+
 ## Project structure
 
 ~~~text
